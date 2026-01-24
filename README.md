@@ -77,7 +77,25 @@ This laboratory experiment focuses on the Emona Telecoms Trainer 101 (ETT 101), 
 <details>
   <summary>Experiment 2 Results</summary>
 
-<!--insert Master Signal output, Speech Module output, Adder output, Phase Shift out, VCO out-->
+**Master Signal: 2KHz signal**
+![2KHz Signal](Simulation_images/Exp2-Waveforms/Exp2_2KHz.jpg)
+
+
+**Master Signal: 100KHz sine and 100KHz cosine**
+![100KHz Signal](Simulation_images/Exp2-Waveforms/Exp2_100KHz_sine_cos.jpg)
+
+
+**Buffer Module Output**
+![Buffer Module Output](Simulation_images/Exp2-Waveforms/Exp2_Buffer.jpg)
+
+
+**Buffer Module Output with Low Gain Settings**
+![Buffer Module Output 2](Simulation_images/Exp2-Waveforms/Exp2_LowBufferGain.jpg)
+
+
+**Adder Module Output**
+![Adder Module Output](Simulation_images/Exp2-Waveforms/Exp2_Adder.jpg)
+
 </details>
 
 ---
@@ -87,8 +105,8 @@ This laboratory exercise focuses on the generation of double-sideband suppressed
 ### DSBSC Characteristics
 - The generated DSBSC waveform had no visible carrier component on the oscilloscope.
 - The amplitude of the DSBSC signal is proportional to the product of the message signal and carrier.
-- Changing the message amplitude changes
-- Power efficiency is higher than standard AM, which transmits a strong carrier that carries no information.
+- Changing the message amplitude changes the overall amplitude of the DSBSC signal but does not change its frequency content.
+- Power efficiency is higher than standard AM as DSBSC eliminates the carrier, which does not carry information.
 
 
 ### Circuit Diagram
@@ -110,12 +128,30 @@ This laboratory exercise focuses on the generation of double-sideband suppressed
 <details>
   <summary>Experiment 5 Results</summary>
 
-<!--insert waveforms-->
+**DSBSC Signal**
+![DSBSC Signal](Simulation_images/Exp5-Waveforms/Exp5_DSBSC.jpg)
+
+
+**DSBSC Signal with Low Buffer Gain Settings**
+![DSBSC Signal Low gain](Simulation_images/Exp5-Waveforms/Exp5_LowGain.jpg)
+
+
+**DSBSC Signal with High Buffer Gain Settings**
+![DSBSC Signal High gain](Simulation_images/Exp5-Waveforms/Exp5_HighGain.jpg)
+
 </details>
 
 ---
 ## Laboratory Experiment 6: Amplitude Modulation (AM) Demodulation Techniques
 This segment emphasizes methods for recovering original baseband signals from AM waveforms. Envelope detection and product detection techniques are applied, and the resulting signals are analyzed for accuracy and fidelity. The work provides insight into practical signal reception, processing, and evaluation in communication systems.
+
+### AM Demodulation Techniques
+
+**Envelope Detector**
+- An envelope detector is a simple AM demodulator that extracts the amplitude variations (envelope) of an AM signal by using a rectifier and a low pass-filter. Envelope Detection provides an easy way to recover message signals however it is prone to wave distortion, especially at high gain settings, and the recovered signal may contain more noise.
+
+**Product Detector**
+- A product detector multiplies the incoming AM signal with a locally generated carrier. This method recovers the message signal more accurately because it uses the carrier reference to reconstruct both amplitude and phase information. When product detection is used high gain settings can still be handled without much distortion and noise performance is generally better.
 
 ### Circuit Diagram
 <details>
@@ -141,6 +177,22 @@ This segment emphasizes methods for recovering original baseband signals from AM
 <details>
   <summary>Experiment 6 Results</summary>
 
-<!--insert waveforms-->
+**Recovering message using Envelope Detector**
+![Envelope Detector](Simulation_images/Exp6-Waveforms/Exp6_AMEnvelope.jpg)
+
+
+**Recovering message using Envelope Detector with high gain settings**
+![Envelope Detector with high gain](Simulation_images/Exp6-Waveforms/Exp6_AMEnvelope-Crosstalk.jpg)
+
+**Recovering message using Product Detector**
+![Product Detector](Simulation_images/Exp6-Waveforms/Exp6_AMProductD.jpg)
+
+
+**Recovering message using Product Detector with high gain settings**
+![Product Detector with high gain](Simulation_images/Exp6-Waveforms/Exp6_AMProductD2.jpg)
+
 </details>
 
+---
+## Learnings Summary
+These experiments provided hands-on experience in signal measurement, generation, and processing. Fundamental abilities in electrical signal observation and analysis were developed through experimentation with the oscilloscope and the Emona Telecoms Trainer 101. The DSBSC signal generation and AM demodulation activities emphasized precise setup, observation, and result interpretation while also strengthening our knowledge towards the principles of amplitude modulation, signal transmission, and recovery. Collectively, these exercises strengthened both theoretical understanding and practical skills in communications.
