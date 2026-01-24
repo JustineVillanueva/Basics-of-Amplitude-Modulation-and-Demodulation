@@ -67,6 +67,7 @@ This laboratory exercise focuses on the generation of double-sideband suppressed
 
 <!--insert diagram-->
 </details>
+
 ### Oscilloscope Display
 <details>
   <summary>Experiment 5 Results</summary>
@@ -84,6 +85,7 @@ This segment emphasizes methods for recovering original baseband signals from AM
 
 <!--insert diagram-->
 </details>
+
 ### Oscilloscope Display
 <details>
   <summary>Experiment 6 Results</summary>
