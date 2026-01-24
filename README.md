@@ -36,12 +36,17 @@ These settings provide a reliable foundation for analyzing signal characteristic
 This laboratory experiment focuses on the Emona Telecoms Trainer 101 (ETT 101), a modular educational platform designed to provide hands-on experience in analog and digital communication systems. It enables practical exploration of signal generation, modulation, and measurement in a controlled laboratory environment.
 
 ### ETT-101 Modules
-- Master Signals Module: Provides an AC signal generator with six outputs, including three analog and three digital signals, for a variety of test and measurement applications.
-- Speech Module: Enables the use and analysis of speech-generated signals instead of standard sine waves, allowing practical exploration of real-world signal behavior.
-- Buffer Module: Functions as an amplifier to increase signal amplitude while maintaining waveform integrity, supporting accurate measurement and signal processing.
-- Adder Module: Combines two or more input signals into a single output, facilitating experiments involving signal superposition and modulation.
-- Phase Shifter Module: Allows precise adjustment of signal phase, essential for phase-sensitive measurements and modulation experiments.
-- Voltage Controlled Oscillator (VCO) Module: Generates an output signal whose frequency is directly controlled by an input voltage, enabling experiments in frequency modulation, signal synthesis, and other variable-frequency applications.
+- **Master Signals Module**: Provides an AC signal generator with six outputs, including three analog and three digital signals, for a variety of test and measurement applications.
+  
+- **Speech Module**: Enables the use and analysis of speech-generated signals instead of standard sine waves, allowing practical exploration of real-world signal behavior.
+  
+- **Buffer Module**: Functions as an amplifier to increase signal amplitude while maintaining waveform integrity, supporting accurate measurement and signal processing.
+  
+- **Adder Module**: Combines two or more input signals into a single output, facilitating experiments involving signal superposition and modulation.
+  
+- **Phase Shifter Module**: Allows precise adjustment of signal phase, essential for phase-sensitive measurements and modulation experiments.
+  
+- **Voltage Controlled Oscillator (VCO) Module**: Generates an output signal whose frequency is directly controlled by an input voltage, enabling experiments in frequency modulation, signal synthesis, and other variable-frequency applications.
 
 ### Circuit Diagram
 <details>
