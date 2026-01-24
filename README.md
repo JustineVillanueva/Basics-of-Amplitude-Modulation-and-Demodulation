@@ -28,7 +28,7 @@ These settings provide a reliable foundation for analyzing signal characteristic
 <details>
   <summary>Experiment 1 Result</summary>
   
-![Experiment 1 Oscilloscope Setup](Simulation_images/Exp1/Exp1_Waveform.jpg)
+![Experiment 1 Oscilloscope Setup](Simulation_images/Exp1-Waveforms/Exp1_Waveform.jpg)
 </details>
 
 ---
@@ -47,7 +47,21 @@ This laboratory experiment focuses on the Emona Telecoms Trainer 101 (ETT 101), 
 <details>
   <summary>Experiment 2 Result</summary>
 
-<!--insert 2.1 Figure 2 and 8, 2.2 Figure 2 and 4, 2.3 Figure 2 and 4-->
+**Figure 2.1-2: Master Signal Module**
+![Experiment 2 Master Signal](Diagrams/Exp2-Waveforms/Exp2_Fig2.1-2.jpg)
+
+**Figure 2.1-8: Buffer Module**
+![Experiment 2 Buffer Modulel](Diagrams/Exp2-Waveforms/Exp2_Fig2.1-8.jpg)
+
+**Figure 2.2-2: Adder Module**
+![Experiment 2 Adder Modulel](Diagrams/Exp2-Waveforms/Exp2_Fig2.2-2.jpg)
+
+**Figure 2.2-4: Phase Shifter Module**
+![Experiment 2 Phase Shifter Modulel](Diagrams/Exp2-Waveforms/Exp2_Fig2.2-4.jpg)
+
+**Figure 2.3-2: VCO Module**
+![Experiment 2 VCO Modulel](Diagrams/Exp2-Waveforms/Exp2_Fig2.3-2.jpg)
+
 </details>
 
 ### Oscilloscope Display
