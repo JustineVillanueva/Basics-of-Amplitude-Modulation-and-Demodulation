@@ -61,6 +61,13 @@ This laboratory experiment focuses on the Emona Telecoms Trainer 101 (ETT 101), 
 ## Laboratory Experiment 5: Double-Sideband Suppressed-Carrier (DSBSC) Signal Generation
 This laboratory exercise focuses on the generation of double-sideband suppressed-carrier (DSB-SC) signals, a key technique in analog communication systems. The experiment emphasizes the concept of carrier suppression, signal spectrum observation, and the practical application of efficient modulation techniques, providing a bridge between theoretical knowledge and hands-on signal generation.
 
+### DSBSC Characteristics
+- The generated DSBSC waveform had no visible carrier component on the oscilloscope.
+- The amplitude of the DSBSC signal is proportional to the product of the message signal and carrier.
+- Changing the message amplitude changes
+- Power efficiency is higher than standard AM, which transmits a strong carrier that carries no information.
+
+
 ### Circuit Diagram
 <details>
   <summary>Experiment 5 Diagrams</summary>
