@@ -25,5 +25,5 @@ These settings provide a reliable foundation for analyzing signal characteristic
 ### Oscilloscope Display
 <details>
   <summary>Experiment 1 Result</summary>
-  ![Experiment 1 Oscilloscope Setup](Simulation_images/Experiment_1/Exp1_Waveform.jpg)
+  ![Experiment 1 Oscilloscope Setup](Simulation_images/Exp1/Exp1_Waveform.jpg)
 </details>
