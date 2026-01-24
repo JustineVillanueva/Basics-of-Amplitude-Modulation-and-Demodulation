@@ -51,17 +51,21 @@ This laboratory experiment focuses on the Emona Telecoms Trainer 101 (ETT 101), 
 
 ![Experiment 2 Master Signal](Diagrams/Exp2-Diagrams/Exp2_Fig2.1-2.jpg)
 
+
 **Figure 2.1-8: Buffer Module**
 
 ![Experiment 2 Buffer Modulel](Diagrams/Exp2-Diagrams/Exp2_Fig2.1-8.jpg)
+
 
 **Figure 2.2-2: Adder Module**
 
 ![Experiment 2 Adder Modulel](Diagrams/Exp2-Diagrams/Exp2_Fig2.2-2.jpg)
 
+
 **Figure 2.2-4: Phase Shifter Module**
 
 ![Experiment 2 Phase Shifter Modulel](Diagrams/Exp2-Diagrams/Exp2_Fig2.2-4.jpg)
+
 
 **Figure 2.3-2: VCO Module**
 
@@ -91,7 +95,15 @@ This laboratory exercise focuses on the generation of double-sideband suppressed
 <details>
   <summary>Experiment 5 Diagrams</summary>
 
-<!--insert diagram-->
+**Figure 3: DSBSC Signal**
+
+![Experiment 5 DSBSC Signal](Diagrams/Exp5-Diagrams/Exp5_Fig3.jpg)
+
+
+**Figure 8: DSBSC with adjustable message amplitude**
+
+![Experiment 5 Adjustable Message Amplitude](Diagrams/Exp5-Diagrams/Exp5_Fig8.jpg)
+
 </details>
 
 ### Oscilloscope Display
@@ -109,7 +121,20 @@ This segment emphasizes methods for recovering original baseband signals from AM
 <details>
   <summary>Experiment 6 Diagrams</summary>
 
-<!--insert diagram-->
+**Figure 3: AM Signal**
+
+![Experiment 6 AM Signal](Diagrams/Exp6-Diagrams/Exp6_Fig3.jpg)
+
+
+**Figure 5: Envelope Detector**
+
+![Experiment 6 Envelope Detector](Diagrams/Exp6-Diagrams/Exp6_Fig5.jpg)
+
+
+**Figure 9: Product Detector**
+
+![Experiment 6  Product Detector](Diagrams/Exp6-Diagrams/Exp6_Fig9.jpg)
+
 </details>
 
 ### Oscilloscope Display
