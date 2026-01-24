@@ -159,7 +159,7 @@ This segment emphasizes methods for recovering original baseband signals from AM
 - An envelope detector is a simple AM demodulator that extracts the amplitude variations (envelope) of an AM signal by using a rectifier and a low pass-filter. Envelope Detection provides an easy way to recover message signals however it is prone to wave distortion, especially at high gain settings, and the recovered signal may contain more noise.
 
 **Product Detector**
-- A product detector multiplies the incoming AM signal with a locally generated carrier. This method recovers the message signal more accurately because it uses the carrier reference to reconstruct both amplitude and phase information. When product detection is used high gain settings can still be handled without much distortion and noise performance is generally better.
+- A product detector multiplies the incoming AM signal with a locally generated carrier. This method recovers the message signal more accurately because it uses the carrier reference to reconstruct both amplitude and phase information. When product detection is used, high gain settings can still be handled without much distortion and noise performance is generally better.
 
 ### Circuit Diagram
 <details>
