@@ -6,6 +6,8 @@ The objective of this repository is to demonstrate practical competence in analo
 ### Materials / Components Used
 - Emona Telecoms-Trainer 101 (ETT-101)
 - Dual Channel 20MHz Oscilloscope
+- ETT-101 Oscilloscope Leads
+- ETT-101 Patch Leads
 
 ---
 ## Laboratory Experiment 1: Oscilloscope Setup and Configuration
@@ -28,3 +30,29 @@ These settings provide a reliable foundation for analyzing signal characteristic
   
 ![Experiment 1 Oscilloscope Setup](Simulation_images/Exp1/Exp1_Waveform.jpg)
 </details>
+
+---
+## Laboratory Experiment 2: Introduction to the Emona Telecoms Trainer 101
+This laboratory experiment focuses on the Emona Telecoms Trainer 101 (ETT 101), a modular educational platform designed to provide hands-on experience in analog and digital communication systems. It enables practical exploration of signal generation, modulation, and measurement in a controlled laboratory environment.
+
+### ETT-101 Modules
+- Master Signals Module: Provides an AC signal generator with six outputs, including three analog and three digital signals, for a variety of test and measurement applications.
+- Speech Module: Enables the use and analysis of speech-generated signals instead of standard sine waves, allowing practical exploration of real-world signal behavior.
+- Buffer Module: Functions as an amplifier to increase signal amplitude while maintaining waveform integrity, supporting accurate measurement and signal processing.
+- Adder Module: Combines two or more input signals into a single output, facilitating experiments involving signal superposition and modulation.
+- Phase Shifter Module: Allows precise adjustment of signal phase, essential for phase-sensitive measurements and modulation experiments.
+- Voltage Controlled Oscillator (VCO) Module: Generates an output signal whose frequency is directly controlled by an input voltage, enabling experiments in frequency modulation, signal synthesis, and other variable-frequency applications.
+
+### Diagrams and Oscilloscope Display
+<details>
+  <summary>Experiment 2 Result</summary>
+  
+**Master Signal Module**
+|  | Circuit Diagram | Oscilloscope Display |
+| 2KHz SINE | ![Experiment 1 Oscilloscope Setup](Circuit_Diagram/Exp2/Exp2_Fig2.jpg) | ![Experiment 1 Oscilloscope Setup](Simulation_images/Exp2/Exp2_MS2KHz.jpg) |
+| 100KHz SINE | ![Experiment 1 Oscilloscope Setup](Simulation_images/Exp1/Exp1_Waveform.jpg) | ![Experiment 1 Oscilloscope Setup](Simulation_images/Exp1/Exp1_Waveform.jpg) |
+| 100KHz COSINE | ![Experiment 1 Oscilloscope Setup](Circuit_Diagram/Exp2/Exp2_Fig2.jpg) | ![Experiment 1 Oscilloscope Setup](Simulation_images/Exp2/Exp2_MS2KHz.jpg) |
+
+</details>
+
+
