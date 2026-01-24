@@ -78,22 +78,27 @@ This laboratory experiment focuses on the Emona Telecoms Trainer 101 (ETT 101), 
   <summary>Experiment 2 Results</summary>
 
 **Master Signal: 2KHz signal**
+
 ![2KHz Signal](Simulation_images/Exp2-Waveforms/Exp2_2KHz.jpg)
 
 
 **Master Signal: 100KHz sine and 100KHz cosine**
+
 ![100KHz Signal](Simulation_images/Exp2-Waveforms/Exp2_100KHz_sine_cos.jpg)
 
 
 **Buffer Module Output**
+
 ![Buffer Module Output](Simulation_images/Exp2-Waveforms/Exp2_Buffer.jpg)
 
 
 **Buffer Module Output with Low Gain Settings**
+
 ![Buffer Module Output 2](Simulation_images/Exp2-Waveforms/Exp2_LowBufferGain.jpg)
 
 
 **Adder Module Output**
+
 ![Adder Module Output](Simulation_images/Exp2-Waveforms/Exp2_Adder.jpg)
 
 </details>
@@ -129,14 +134,17 @@ This laboratory exercise focuses on the generation of double-sideband suppressed
   <summary>Experiment 5 Results</summary>
 
 **DSBSC Signal**
+
 ![DSBSC Signal](Simulation_images/Exp5-Waveforms/Exp5_DSBSC.jpg)
 
 
 **DSBSC Signal with Low Buffer Gain Settings**
+
 ![DSBSC Signal Low gain](Simulation_images/Exp5-Waveforms/Exp5_LowGain.jpg)
 
 
 **DSBSC Signal with High Buffer Gain Settings**
+
 ![DSBSC Signal High gain](Simulation_images/Exp5-Waveforms/Exp5_HighGain.jpg)
 
 </details>
@@ -178,17 +186,21 @@ This segment emphasizes methods for recovering original baseband signals from AM
   <summary>Experiment 6 Results</summary>
 
 **Recovering message using Envelope Detector**
+
 ![Envelope Detector](Simulation_images/Exp6-Waveforms/Exp6_AMEnvelope.jpg)
 
 
 **Recovering message using Envelope Detector with high gain settings**
+
 ![Envelope Detector with high gain](Simulation_images/Exp6-Waveforms/Exp6_AMEnvelope-Crosstalk.jpg)
 
 **Recovering message using Product Detector**
+
 ![Product Detector](Simulation_images/Exp6-Waveforms/Exp6_AMProductD.jpg)
 
 
 **Recovering message using Product Detector with high gain settings**
+
 ![Product Detector with high gain](Simulation_images/Exp6-Waveforms/Exp6_AMProductD2.jpg)
 
 </details>
