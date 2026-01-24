@@ -48,19 +48,19 @@ This laboratory experiment focuses on the Emona Telecoms Trainer 101 (ETT 101), 
   <summary>Experiment 2 Result</summary>
 
 **Figure 2.1-2: Master Signal Module**
-![Experiment 2 Master Signal](Diagrams/Exp2-Waveforms/Exp2_Fig2.1-2.jpg)
+![Experiment 2 Master Signal](Diagrams/Exp2-Diagrams/Exp2_Fig2.1-2.jpg)
 
 **Figure 2.1-8: Buffer Module**
-![Experiment 2 Buffer Modulel](Diagrams/Exp2-Waveforms/Exp2_Fig2.1-8.jpg)
+![Experiment 2 Buffer Modulel](Diagrams/Exp2-Diagrams/Exp2_Fig2.1-8.jpg)
 
 **Figure 2.2-2: Adder Module**
-![Experiment 2 Adder Modulel](Diagrams/Exp2-Waveforms/Exp2_Fig2.2-2.jpg)
+![Experiment 2 Adder Modulel](Diagrams/Exp2-Diagrams/Exp2_Fig2.2-2.jpg)
 
 **Figure 2.2-4: Phase Shifter Module**
-![Experiment 2 Phase Shifter Modulel](Diagrams/Exp2-Waveforms/Exp2_Fig2.2-4.jpg)
+![Experiment 2 Phase Shifter Modulel](Diagrams/Exp2-Diagrams/Exp2_Fig2.2-4.jpg)
 
 **Figure 2.3-2: VCO Module**
-![Experiment 2 VCO Modulel](Diagrams/Exp2-Waveforms/Exp2_Fig2.3-2.jpg)
+![Experiment 2 VCO Modulel](Diagrams/Exp2-Diagrams/Exp2_Fig2.3-2.jpg)
 
 </details>
 
