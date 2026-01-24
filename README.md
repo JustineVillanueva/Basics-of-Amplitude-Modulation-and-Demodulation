@@ -1,4 +1,4 @@
-# Basics-of-Amplitude-Modulation-and-Demodulation
+# Basics-of-DSBSC-Modulation-and-Amplitude-Demodulation
 ### Objective
 The objective of this repository is to demonstrate practical competence in analog communication systems through a structured set of laboratory experiments. These experiments cover oscilloscope configuration and signal analysis, amplitude modulation (AM), double-sideband suppressed-carrier (DSBSC) modulation, and demodulation techniques.
 
