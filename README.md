@@ -43,16 +43,51 @@ This laboratory experiment focuses on the Emona Telecoms Trainer 101 (ETT 101), 
 - Phase Shifter Module: Allows precise adjustment of signal phase, essential for phase-sensitive measurements and modulation experiments.
 - Voltage Controlled Oscillator (VCO) Module: Generates an output signal whose frequency is directly controlled by an input voltage, enabling experiments in frequency modulation, signal synthesis, and other variable-frequency applications.
 
-### Diagrams and Oscilloscope Display
+### Circuit Diagram
 <details>
   <summary>Experiment 2 Result</summary>
-  
-**Master Signal Module**
-|  | Circuit Diagram | Oscilloscope Display |
-| 2KHz SINE | ![Experiment 1 Oscilloscope Setup](Circuit_Diagram/Exp2/Exp2_Fig2.jpg) | ![Experiment 1 Oscilloscope Setup](Simulation_images/Exp2/Exp2_MS2KHz.jpg) |
-| 100KHz SINE | ![Experiment 1 Oscilloscope Setup](Simulation_images/Exp1/Exp1_Waveform.jpg) | ![Experiment 1 Oscilloscope Setup](Simulation_images/Exp1/Exp1_Waveform.jpg) |
-| 100KHz COSINE | ![Experiment 1 Oscilloscope Setup](Circuit_Diagram/Exp2/Exp2_Fig2.jpg) | ![Experiment 1 Oscilloscope Setup](Simulation_images/Exp2/Exp2_MS2KHz.jpg) |
 
+<!--insert 2.1 Figure 2 and 8, 2.2 Figure 2 and 4, 2.3 Figure 2 and 4-->
 </details>
 
+### Oscilloscope Display
+<details>
+  <summary>Experiment 2 Results</summary>
+
+<!--insert Master Signal output, Speech Module output, Adder output, Phase Shift out, VCO out-->
+</details>
+
+---
+## Laboratory Experiment 5: Double-Sideband Suppressed-Carrier (DSBSC) Signal Generation
+This laboratory exercise focuses on the generation of double-sideband suppressed-carrier (DSB-SC) signals, a key technique in analog communication systems. The experiment emphasizes the concept of carrier suppression, signal spectrum observation, and the practical application of efficient modulation techniques, providing a bridge between theoretical knowledge and hands-on signal generation.
+
+### Circuit Diagram
+<details>
+  <summary>Experiment 5 Diagrams</summary>
+
+<!--insert diagram-->
+</details>
+### Oscilloscope Display
+<details>
+  <summary>Experiment 5 Results</summary>
+
+<!--insert waveforms-->
+</details>
+
+---
+## Laboratory Experiment 6: Amplitude Modulation (AM) Demodulation Techniques
+This segment emphasizes methods for recovering original baseband signals from AM waveforms. Envelope detection and product detection techniques are applied, and the resulting signals are analyzed for accuracy and fidelity. The work provides insight into practical signal reception, processing, and evaluation in communication systems.
+
+### Circuit Diagram
+<details>
+  <summary>Experiment 6 Diagrams</summary>
+
+<!--insert diagram-->
+</details>
+### Oscilloscope Display
+<details>
+  <summary>Experiment 6 Results</summary>
+
+<!--insert waveforms-->
+</details>
 
