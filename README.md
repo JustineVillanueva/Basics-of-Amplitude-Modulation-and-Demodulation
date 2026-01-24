@@ -23,4 +23,7 @@ The oscilloscope was configured to accurately observe the input signals by setti
 These settings provide a reliable foundation for analyzing signal characteristics in subsequent amplitude modulation and demodulation experiments.
 
 ### Oscilloscope Display
-<!--Insert exp 1 oscilloscope display--> 
+<details>
+  <summary>Experiment 1 Result</summary>
+  <!--image-->
+</details>
